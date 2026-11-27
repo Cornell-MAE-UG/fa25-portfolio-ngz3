@@ -12,9 +12,4 @@ image: /assets/images/system.png
 
 
 
-```
-```
-
-
-
 
