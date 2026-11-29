@@ -7,7 +7,7 @@ image: /assets/images/spaceship-design.jpg
 
 ---
 
-
+we are taking apart a string trimmer
 ```
 ```
 
