@@ -3,7 +3,7 @@ layout: project
 title: Mechanics of Materials Ansys
 description: Actuator system analysis
 worked with: Badia Syed (bs867)
-image: /assets/images/anysys4.png
+image: /assets/images/ansys4.png
 
 ---
 
