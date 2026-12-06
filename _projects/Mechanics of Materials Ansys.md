@@ -9,11 +9,11 @@ image: /assets/images/system.png
 
 ### Baseline Design
 
-Results
+### Results
 
 1. Hand Calc
 <p align="center">
-  <img src="{{ '/assets/images/Fix_Hand_Calc.jpg' | relative_url }}"
+  <img src="{{ '/assets/images/44982.jpg' | relative_url }}"
        alt="ANSYS maximum normal stress contour"
        width="700">
 </p>
