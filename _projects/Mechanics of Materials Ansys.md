@@ -2,8 +2,8 @@
 layout: project
 title: Mechanics of Materials Ansys
 description: Actuator system analysis
-technologies: [Goodnotes, Excel]
-image: /assets/images/system.png
+worked with: Badia Syed (bs867)
+image: /assets/images/anysys4.png
 
 ---
 
@@ -44,7 +44,7 @@ Nayana: The hand calculated max normal stress is consistently lower than the FEM
 
 Nayana: The hand calculated max displacement is consistently lower than the FEM maximum. This difference is much closer compared to the difference with the normal stress because the hand calc is using a simplified model of a cantilever beam but the FEM considers the 3D real impacts to deflection. The connection to the wrench (.1 in) actually can deform while in our calculations you assume it is rigid.
 
-### Your Design
+### My Design
 
 1. CAD Design
 
