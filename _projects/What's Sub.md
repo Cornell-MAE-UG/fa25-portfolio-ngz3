@@ -176,11 +176,27 @@ This model shows how the applied torque affects the submarine's yaw rate and, in
 Proportional (P) Controller
 To control our heading, we need some type of feedback controller. We began with using a simpler P-controller. Error is defined as e(t)=r(t) - θ(t). The proportional controller produces a control signal defined as u(t)=Kpe(t). Setting this equal to our equation of motion, Idθ2/dt2+b dθ/dt=u(t), and using Laplace transformations, the closed loop transfer function is GCL(s)=KP/Is^2+bs+KP. When compared the standard second order transfer function, we get that wn=squareroot(Kp/I) and zeta =b/2squareroot(IKp) . The transfer function for the control effort, GU(s)=U(s)/ θref(s) =K(Is^2+bs)/Is^2+bs+KP and umax=Kp( θref- θ(0)), since  θ(0)=0, then umax=K θpref.  
 
+<p align="center">
+  <img src="{{ '/assets/images/flow.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
-I experimented with different values of KP  to achieve a rise time, tr0.75 s, with ref=1 rad. I was able to achieve this with  KP  42. The steady state error was 0. But, it’s important to note that the percentage max overshoot was 38.0118% at KP = 42, which of course only increases as we increase KP and the system becomes more unstable. Additionally the settling time is ts=7.5716 s at KP = 42.
+I experimented with different values of KP  to achieve a rise time, tr less than or equal to 0.75 s, with θref=1 rad. I was able to achieve this with  KP greater than or equal to 42. The steady state error was 0. But, it’s important to note that the percentage max overshoot was 38.0118% at KP = 42, which of course only increases as we increase KP and the system becomes more unstable. Additionally the settling time is ts=7.5716 s at KP = 42.
 
+<p align="center">
+  <img src="{{ '/assets/images/up1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+<p align="center">
+  <img src="{{ '/assets/images/up2.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
-Proportional-Derivative (PD) Controller
+### Proportional-Derivative (PD) Controller
+
 Our overshoot is still quite high, so we tried changing the controller to a PD-controller to reduce it. Our new controller is defined as u(t)=Kp(r(t) - (t))+Kd(-d(t)dt). Setting this equal to our equation of motion, Id2dt2+bddt=u(t), and using Laplace transformations, we get the new closed loop transfer function, GCL(s)=KpIs2+(b+Kd)s+Kp. Our control effort transfer function is defined as GU(s)=KP(Is2+bs)Is2+(b+Kd)s+Kp. 
  
 
