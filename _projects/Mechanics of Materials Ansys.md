@@ -6,6 +6,7 @@ worked with: Badia Syed (bs867)
 image: /assets/images/ansys4.png
 
 ---
+Worked with Badia Syed (bs867)
 
 ### Baseline Design
 
@@ -65,7 +66,16 @@ Density = .16 lbs/in^3
 
 3. Diagram communicating how loads and boundary conditions were applied to your FEM model.
 
-
+<p align="center">
+  <img src="{{ '/assets/images/1.3.jpg' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+<p align="center">
+  <img src="{{ '/assets/images/1.2.jpg' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 4. Contour plot of maximum normal stress from FEM
 <p align="center">
   <img src="{{ '/assets/images/ansys3.png' | relative_url }}"
