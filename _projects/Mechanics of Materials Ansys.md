@@ -60,11 +60,17 @@ The hand calculated max displacement is consistently lower than the FEM maximum.
 2\. Describe material used and its relevant mechanical properties.
 
 Material: Titanium, Ti-6Al-4V
+
 Young’s Modulus = 16.7e6 psi 
+
 Poisson's Ratio = .36  
+
 Tensile Strength = 152.5e3 psi
+
 Fracture Toughness  = 82.8e3 psi sqrt(in)
+
 Fatigue Strength = 97e3 psi 
+
 Density = .16 lbs/in^3
 
 3\. Diagram communicating how loads and boundary conditions were applied to your FEM model.
@@ -109,9 +115,13 @@ The FEM calculations shows the maximum normal stress at the right corner of the 
 resistance of your design
 
 Weight: .396 lbs 
+
 Cost: $4.59 (11.6 USD/lb)
+
 Recyclability: It is recyclable and disposable
+
 Machinability: Moderately machinable
+
 Corrosion: Excellent resistance to fresh water corrosion
 
 ### Reflection
