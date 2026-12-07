@@ -12,7 +12,9 @@ Worked with Badia Syed (bs867)
 
 ### Results
 
-1. Hand Calc
+
+Hand Calc
+
 <p align="center">
   <img src="{{ '/assets/images/44982.jpg' | relative_url }}"
        alt="ANSYS maximum normal stress contour"
@@ -20,7 +22,7 @@ Worked with Badia Syed (bs867)
 </p>
 
 
-2. Base Design
+Base Design
 
 <p align="center">
   <img src="{{ '/assets/images/ansys1.png' | relative_url }}"
