@@ -143,22 +143,29 @@ However, it settles at a different heading from its original heading.
 
 ### State Space
 To model the submarine’s yaw motion, the following equation of motion was used: 
-I+b=(t)
-Where  is the submarine’s yaw angle,  is its yaw rate and  is its yaw acceleration. I represents the submarine’s rotational inertia and b is the rotational damping coefficient and I+b=(t) is the applied yaw torque. 
+Iθ̈  +bθdot=tau(t)
+Where  is the submarine’s yaw angle,  is its yaw rate and  is its yaw acceleration. I represents the submarine’s rotational inertia and b is the rotational damping coefficient and Iθ̈  +bθdot=tau(t) is the applied yaw torque. 
 To put this equation into state-space form, two state variables were defined:
-x1=  and x2= 
+x1= θ and x2= θdot
 The first state represents the submarine’s heading angle, and the second represents how fast the heading changes. The input is the applied torque (t) and the output in the heading angle, . 
 Utilizing these state variables, the first state equation is:
-x1=x2
+x1dot=x2
 Now rearranging the equation of motion for yaw acceleration gives the second state equation: 
-x2 = -bIx2 + 1I(t)
+x2dot = -b/I x2 + 1/I tau(t)
 These equations can then be written in matrix form:
 
-
+<p align="center">
+  <img src="{{ '/assets/images/mat1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 Because the output is the heading angle, y = x1, the output equation is as follows: 
-
-
+<p align="center">
+  <img src="{{ '/assets/images/mat1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 
 
@@ -167,7 +174,7 @@ This model shows how the applied torque affects the submarine's yaw rate and, in
 ### Closed Loop- Feedback Controllers
 
 Proportional (P) Controller
-To control our heading, we need some type of feedback controller. We began with using a simpler P-controller. Error is defined as e(t)=r(t) - (t). The proportional controller produces a control signal defined as u(t)=Kpe(t). Setting this equal to our equation of motion, Id2dt2+bddt=u(t), and using Laplace transformations, the closed loop transfer function is GCL(s)=KPIs2+bs+KP. When compared the standard second order transfer function, we get that n=KpI and =b2IKp . The transfer function for the control effort, GU(s)=U(s)ref(s)=K(Is2+bs)Is2+bs+KP and umax=Kp(ref-(0)), since (0)=0, then umax=Kpref.  
+To control our heading, we need some type of feedback controller. We began with using a simpler P-controller. Error is defined as e(t)=r(t) - θ(t). The proportional controller produces a control signal defined as u(t)=Kpe(t). Setting this equal to our equation of motion, Idθ2/dt2+b dθ/dt=u(t), and using Laplace transformations, the closed loop transfer function is GCL(s)=KP/Is^2+bs+KP. When compared the standard second order transfer function, we get that wn=squareroot(Kp/I) and zeta =b/2squareroot(IKp) . The transfer function for the control effort, GU(s)=U(s)/ θref(s) =K(Is^2+bs)/Is^2+bs+KP and umax=Kp( θref- θ(0)), since  θ(0)=0, then umax=K θpref.  
 
 
 I experimented with different values of KP  to achieve a rise time, tr0.75 s, with ref=1 rad. I was able to achieve this with  KP  42. The steady state error was 0. But, it’s important to note that the percentage max overshoot was 38.0118% at KP = 42, which of course only increases as we increase KP and the system becomes more unstable. Additionally the settling time is ts=7.5716 s at KP = 42.
