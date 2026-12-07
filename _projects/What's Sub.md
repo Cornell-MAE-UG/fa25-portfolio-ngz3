@@ -39,29 +39,11 @@ Rotational inertia: The moment of inertia of the vehicle determines its resistan
 Weight and buoyancy: Gravitational and buoyant forces act vertically through the center of gravity and center of buoyancy, respectively. Under the assumed operating conditions, these forces do not produce a moment about the vertical yaw axis.
 External disturbances: Water currents and turbulence may introduce additional forces and moments. However, these disturbances are neglected in the simplified model.
 
- ODE: Id2dt2+bddt=𝜏(t) 
-
-Laplace transform: Iℒ{d2dt2} +bℒ{ddt} =ℒ{𝜏(t)} 
-Laplace transform properties:
-ℒ{ddt} = s(s) - (0)
-ℒ{ddt} = s2(s)-s(0) - ddt(0)
-
-I[s2(s)-s(0)-(0)]+b[s(s)-(0)]=T(s)
-
-Initial conditions:
-(0)=0
-(0)=0
-
-Is2(s)+bs(s)=T(s)
-(Is2+bs)(s)=T(s)
-
-
-Transfer function: outputinput=angular positionapplied torque=(s)T(s)=1Is2+bs
-
- 
-
-
-
+<p align="center">
+  <img src="{{ '/assets/images/ode.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 
 ### Open Loop Analysis
