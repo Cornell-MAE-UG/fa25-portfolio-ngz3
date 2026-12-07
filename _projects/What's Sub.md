@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "What's Sub"
-image: /assets/images/LSF.jpg
+image: /assets/images/sub.jpg
 ---
 
 Worked with Badia Syed (bs867), Suri Skomra (sis39), Catherine Seo (cks96), and Ei Thiri Kyaw (et448)
