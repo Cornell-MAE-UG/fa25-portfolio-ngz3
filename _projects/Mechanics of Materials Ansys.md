@@ -41,11 +41,11 @@ Base Design
 1\. How do the FEM and hand calculated maximum normal stresses compare? If they
 differ significantly, why?
 
-Nayana: The hand calculated max normal stress is consistently lower than the FEM maximum. This difference is significant because the drive’s stress connection at the attachment to the wrench was not used in hand calc but it was in the FEM. The hand calc is simply using the midline of the handle and simplifying the wrench to cantilever beam.
+The hand calculated max normal stress is consistently lower than the FEM maximum. This difference is significant because the drive’s stress connection at the attachment to the wrench was not used in hand calc but it was in the FEM. The hand calc is simply using the midline of the handle and simplifying the wrench to cantilever beam.
 
 2\. How do the FEM and hand calculated displacements compare? If they differ, why?
 
-Nayana: The hand calculated max displacement is consistently lower than the FEM maximum. This difference is much closer compared to the difference with the normal stress because the hand calc is using a simplified model of a cantilever beam but the FEM considers the 3D real impacts to deflection. The connection to the wrench (.1 in) actually can deform while in our calculations you assume it is rigid.
+The hand calculated max displacement is consistently lower than the FEM maximum. This difference is much closer compared to the difference with the normal stress because the hand calc is using a simplified model of a cantilever beam but the FEM considers the 3D real impacts to deflection. The connection to the wrench (.1 in) actually can deform while in our calculations you assume it is rigid.
 
 ### My Design
 
@@ -58,6 +58,7 @@ Nayana: The hand calculated max displacement is consistently lower than the FEM 
 </p>
 
 2\. Describe material used and its relevant mechanical properties.
+
 Material: Titanium, Ti-6Al-4V
 Young’s Modulus = 16.7e6 psi 
 Poisson's Ratio = .36  
@@ -89,7 +90,8 @@ Density = .16 lbs/in^3
 
 5\. Summarize results from FEM calculation showing maximum normal stress (anywhere)
 and load point deflection
-Nayana: The FEM calculations shows the maximum normal stress at the right corner of the drive (68.994 ksi) while the other side is the minimum normal stress. This shows the max normal stress is experiencing tension while the other side is experiencing compression. For load point deflection, the is max is at the far end of the wrench while the beginning where the head is experiences almost 0 deflection. It deflects about 1.2123. It consistently deflects more the further away from the drive. 
+
+The FEM calculations shows the maximum normal stress at the right corner of the drive (68.994 ksi) while the other side is the minimum normal stress. This shows the max normal stress is experiencing tension while the other side is experiencing compression. For load point deflection, the is max is at the far end of the wrench while the beginning where the head is experiences almost 0 deflection. It deflects about 1.2123. It consistently deflects more the further away from the drive. 
 
 <p align="center">
   <img src="{{ '/assets/images/ansys4.png' | relative_url }}"
@@ -105,6 +107,7 @@ Nayana: The FEM calculations shows the maximum normal stress at the right corner
 
 6\. Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion
 resistance of your design
+
 Weight: .396 lbs 
 Cost: $4.59 (11.6 USD/lb)
 Recyclability: It is recyclable and disposable
@@ -116,21 +119,21 @@ Corrosion: Excellent resistance to fresh water corrosion
 1\. What other environmental, economic, safety or aesthetic factors would you consider in
 a design that you were going to manufacture and sell?
 
-Nayana: It could create toxic gas when melting the raw materials to make the wrench. The manufacturing chain should be simple and efficient in order to be economic. Use machinery to deal with hot, toxic materials like polishing or coating so that humans will not suffer. It should have a ergonomic grip to allow more comfort and the shape shouldn’t be a rectangle but a filleted curved design so it takes less space and is more pleasing. 
+It could create toxic gas when melting the raw materials to make the wrench. The manufacturing chain should be simple and efficient in order to be economic. Use machinery to deal with hot, toxic materials like polishing or coating so that humans will not suffer. It should have a ergonomic grip to allow more comfort and the shape shouldn’t be a rectangle but a filleted curved design so it takes less space and is more pleasing. 
 
 2\. What additional information, knowledge and skills would you need to acquire to fully
 design, cost and manufacture such a torque wrench?
 
-Nayana: I would need to know how to acquire a large amount of Titanium 60Al-4V and what heavy duty machinery is needed to process it into the molds of the design. I need to know what the demand for this product is and who are experts in this industry that I can rely to assist me in this manufacturing set up. How to operate the machinery and set up a safe chain to manufacture? How laborious is the whole manufacturing cycle and how many employees are necessary to produce the wrenches? 
+I would need to know how to acquire a large amount of Titanium 60Al-4V and what heavy duty machinery is needed to process it into the molds of the design. I need to know what the demand for this product is and who are experts in this industry that I can rely to assist me in this manufacturing set up. How to operate the machinery and set up a safe chain to manufacture? How laborious is the whole manufacturing cycle and how many employees are necessary to produce the wrenches? 
 
 3\. Beyond Google searching and AI queries, and if your job depended on it, how would
 you go about acquiring the requisite knowledge and skills and where might you find
 needed information?
 
-Nayana: I would reach out to experts in the industries who have experience in the topic I am interested in. Alternatively, I would go to a library and look for textual resources that have the information I might need. 
+I would reach out to experts in the industries who have experience in the topic I am interested in. Alternatively, I would go to a library and look for textual resources that have the information I might need. 
 
 4\. As you consider the above questions, why do you think that lifelong learning is es-
 sential for engineers? How do you envision yourself approaching continuous learning
 throughout your career?
 
-Nayana: I think lifelong learning is essential for engineers since the world is always changing and engineers must be able to attempt to technology, environment, society, etc. in order for products to still be useful for our world. I envision myself continuing my education after starting a career and growing in the industry where I can keep learning skills that will make me a better engineer. 
+I think lifelong learning is essential for engineers since the world is always changing and engineers must be able to attempt to technology, environment, society, etc. in order for products to still be useful for our world. I envision myself continuing my education after starting a career and growing in the industry where I can keep learning skills that will make me a better engineer. 
