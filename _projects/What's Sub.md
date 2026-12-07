@@ -117,14 +117,28 @@ This demonstrates that although the submarine exhibits natural rotational dampin
 ### Open loop impulse response
 Set T(s) = 1 Nms
 
-(s)=1Is2+bs
-(t)= 1b(1-e)-b/I  *t
+(s)=1/Is^2+bs
+(t)= 1/b (1-e)^-b/I *t
 
+<p align="center">
+  <img src="{{ '/assets/images/bod3.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 The submarine starts rotating due to the initial applied angular impulse. The damping starts to reduce its rotational velocity until eventually it is not rotating..
 However, it settles at a different heading from its original heading.
 
-
+<p align="center">
+  <img src="{{ '/assets/images/bod4.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+<p align="center">
+  <img src="{{ '/assets/images/bod5.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 
 ### State Space
