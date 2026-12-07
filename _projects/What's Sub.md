@@ -79,14 +79,14 @@ A feedback loop is necessary to maintain stability and prevent the rotational ve
 ### Steady State Behavior
 For constant unit torque input: T(s)=1/s
 
-Heading response: $\theta$(t)=0.07184t-0.06874(1-e^-1.045t)
+Heading response: θ(t)=0.07184t-0.06874(1-e^-1.045t)
 
 as time heads to infinity: 
-$\theta$(t)=0.07184t-0.06874 which also heads to infinity
-At steady state, $\ddot{\theta}$= zero:
-I $\ddot{\theta}$ +b $\dot{\theta}$ = tau(t)
-0+b $\dot{\theta}$ ss= tau
-Therefore,   $\dot{\theta}$ ss=tau/b
+θ(t)=0.07184t-0.06874 which also heads to infinity
+At steady state, θ̈  = zero:
+I θ̈  +b θdot = tau(t)
+0+b θdot ss= tau
+Therefore,  θdot ss=tau/b
 
 
 G(s)=113.32s2+13.92s
