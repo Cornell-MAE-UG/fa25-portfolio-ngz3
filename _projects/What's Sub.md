@@ -88,12 +88,22 @@ I θ̈  +b θdot = tau(t)
 0+b θdot ss= tau
 Therefore,  θdot ss=tau/b
 
+<p align="center">
+  <img src="{{ '/assets/images/bod1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+<p align="center">
+  <img src="{{ '/assets/images/bod2.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
-G(s)=113.32s2+13.92s
+G(s)= 1/ 113.32s^2+13.92s
 
-G(s)=113.92s(0.957s+1)
+G(s)= 1/ 113.92s(0.957s+1)
 
-OL=Ib = 13.32/13.92 = 0.957s
+Tau OL=I/b = 13.32/13.92 = 0.957s
 
 The open-loop system does not achieve a finite steady-state heading under a constant applied torque due to the presence of a pole at the origin. However, the angular velocity converges to a constant value as the hydrodynamic damping torque balances the applied torque. For a unit step torque input of 1 N·m, the predicted steady-state angular velocity is 0.07184 rad/s .
 
