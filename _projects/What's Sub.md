@@ -45,38 +45,48 @@ External disturbances: Water currents and turbulence may introduce additional fo
        width="700">
 </p>
 
+<p align="center">
+  <img src="{{ '/assets/images/o1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+
+<p align="center">
+  <img src="{{ '/assets/images/o2.png' | relative_url }}"
+       alt="ANSYS
+        maximum normal stress contour"
+       width="700">
+</p>
+
+<p align="center">
+  <img src="{{ '/assets/images/o3.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 ### Open Loop Analysis
 
-ODE: Id2dt2+bddt=𝜏(t) 
-Initial conditions:
-(0)=0
-(0)=0
-Laplace transform: 
-Is2(s)+bs(s)=T(s)
-(Is2+bs)(s)=T(s)
-
-Transfer function: (s)T(s)=1Is2+bs = 113.32s2+13.92s
-s(13.32s + 13.92) = 0 
-2 poles:
-s1=0
-s2= -1.045
+<p align="center">
+  <img src="{{ '/assets/images/openloop.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 This shows stability when not forced but not asymptotically stable
 The rotational velocity will continue to decay when torque is no longer applied
 A feedback loop is necessary to maintain stability and prevent the rotational velocity from decaying 
 
 ### Steady State Behavior
-For constant unit torque input: T(s)=1s
+For constant unit torque input: T(s)=1/s
 
-Heading response: (t)=0.07184t-0.06874(1-e-1.045t)
+Heading response: $\theta$(t)=0.07184t-0.06874(1-e^-1.045t)
 
 as time heads to infinity: 
-(t)=0.07184t-0.06874 which also heads to infinity
-At steady state, = zero:
-I+b=(t)
-0+bss=
-Therefore,   ss=/b
+$\theta$(t)=0.07184t-0.06874 which also heads to infinity
+At steady state, $\ddot{\theta}$= zero:
+I $\ddot{\theta}$ +b $\dot{\theta}$ = tau(t)
+0+b $\dot{\theta}$ ss= tau
+Therefore,   $\dot{\theta}$ ss=tau/b
 
 
 G(s)=113.32s2+13.92s
@@ -90,6 +100,9 @@ The open-loop system does not achieve a finite steady-state heading under a cons
 When the applied torque is removed, the angular velocity gradually decays to zero due to hydrodynamic damping. However, the submarine remains at its new heading rather than returning to its original orientation, since there is no passive restoring torque in the yaw direction.
 
 This demonstrates that although the submarine exhibits natural rotational damping, it lacks inherent heading restoration. Feedback control is therefore necessary to maintain a desired heading and reject external disturbances.
+
+
+
 
 ### Open loop impulse response
 Set T(s) = 1 Nms
