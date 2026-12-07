@@ -13,7 +13,7 @@ Worked with Badia Syed (bs867)
 ### Results
 
 
-Hand Calc
+Hand Calculations
 
 <p align="center">
   <img src="{{ '/assets/images/44982.jpg' | relative_url }}"
