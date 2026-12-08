@@ -197,12 +197,20 @@ I experimented with different values of KP  to achieve a rise time, tr less than
 
 ### Proportional-Derivative (PD) Controller
 
-Our overshoot is still quite high, so we tried changing the controller to a PD-controller to reduce it. Our new controller is defined as u(t)=Kp(r(t) - (t))+Kd(-d(t)dt). Setting this equal to our equation of motion, Id2dt2+bddt=u(t), and using Laplace transformations, we get the new closed loop transfer function, GCL(s)=KpIs2+(b+Kd)s+Kp. Our control effort transfer function is defined as GU(s)=KP(Is2+bs)Is2+(b+Kd)s+Kp. 
- 
+<p align="center">
+  <img src="{{ '/assets/images/tired.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
-Adding a derivative controller will reduce overshoot but it also increases rise time. So, my new criteria is tr1 s and % MO10%. I used the same reference input of 1 radian. I tried to keep my KP=42 which is the boundary I found in the last question but this was difficult with the criteria I wanted to achieve. I found that KP=47 and KD=17 worked well to achieve both goals. If I wanted 0% overshoot while keeping KP=42, I needed a minimum value of KD=31. 
 
+I used ChatGPT to make MATLAB code for the PD controller. Adding a derivative controller will reduce overshoot but it also increases rise time. So, my new criteria is tr less than or equal to 1s and % MO less that or equal to 10%. I used the same reference input of 1 radian. I tried to keep my KP=42 which is the boundary I found in the last question but this was difficult with the criteria I wanted to achieve. I found that KP=47 and KD=17 worked well to achieve both goals. If I wanted 0% overshoot while keeping KP=42, I needed a minimum value of KD=31. 
 
+<p align="center">
+  <img src="{{ '/assets/images/blop1.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 
 
 Overall, the PD-controller works much better than just the P-controller alone because the PD controller finds a good balance between the percent overshoot, the settling time, and rise time. We would need a bit more specific information to limit the max control effort and that may help us figure out if we should further look into a proportional-integral controller or proportional-integral-derivative controller. 	
