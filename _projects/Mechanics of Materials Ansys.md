@@ -61,6 +61,8 @@ The hand calculated max displacement is consistently lower than the FEM maximum.
 
 Material: Titanium, Ti-6Al-4V
 
+This is lightweight, low cost, machinable, and water corresion resistant
+
 Young’s Modulus = 16.7e6 psi 
 
 Poisson's Ratio = .36  
