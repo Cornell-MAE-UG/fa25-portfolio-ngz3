@@ -4,7 +4,7 @@ title: Fluid-Mechanical Dissection
 description: Assignment
 image: /assets/images/IMG_1700.jpg
 ---
-
+[Fluid Mechanical Dissection](https://www.youtube.com/watch?v=PMFa5N98xlY)
 
 We are taking apart a string trimmer (weed wacker)
 
