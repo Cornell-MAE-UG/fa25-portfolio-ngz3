@@ -3,11 +3,11 @@ layout: project
 title: Fluid-Mechanical Dissection
 description: Assignment
 technologies: [Goodnotes, Excel]
-image: /assets/images/spaceship-design.jpg
+image: /assets/images/IMG_1700.jpg
 
 ---
 
-we are taking apart a string trimmer
+We are taking apart a string trimmer
 ```
 ```
 
