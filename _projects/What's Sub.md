@@ -212,7 +212,16 @@ I used ChatGPT to make MATLAB code for the PD controller. Adding a derivative co
        width="700">
 </p>
 
-
+<p align="center">
+  <img src="{{ '/assets/images/blop2.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
+<p align="center">
+  <img src="{{ '/assets/images/blop3.png' | relative_url }}"
+       alt="ANSYS maximum normal stress contour"
+       width="700">
+</p>
 Overall, the PD-controller works much better than just the P-controller alone because the PD controller finds a good balance between the percent overshoot, the settling time, and rise time. We would need a bit more specific information to limit the max control effort and that may help us figure out if we should further look into a proportional-integral controller or proportional-integral-derivative controller. 	
 
 ### Conclusion
